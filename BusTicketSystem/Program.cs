@@ -46,6 +46,7 @@ class Program
             Console.WriteLine("║  8. Display User Invoices            ║");
             Console.WriteLine("║  9. Pay Invoice                      ║");
             Console.WriteLine("║ 10. Display User Tickets             ║");
+            Console.WriteLine("║ 11. Show Schedule Details            ║");
             Console.WriteLine("║  0. Exit                             ║");
             Console.WriteLine("╚══════════════════════════════════════╝");
             Console.Write("\nChoice: ");
@@ -146,7 +147,7 @@ class Program
 
                     try
                     {
-                        var schedule =
+                        var schedul =
                             scheduleService.CreateSchedule(
                                 departureCity,
                                 arrivalCity,
@@ -155,7 +156,7 @@ class Program
                                 busId);
 
                         Console.WriteLine("\nSchedule Created");
-                        Console.WriteLine(schedule);
+                        Console.WriteLine(schedul);
                     }
                     catch (Exception ex)
                     {
@@ -169,9 +170,9 @@ class Program
                     var schedules =
                         scheduleService.GetAllSchedule();
 
-                    foreach (var schedule in schedules)
+                    foreach (var s in schedules)
                     {
-                        Console.WriteLine(schedule);
+                        Console.WriteLine(s);
                     }
 
                     break;
@@ -250,6 +251,83 @@ class Program
                     {
                         Console.WriteLine(ticket);
                     }
+
+                    break;
+                case "11":
+
+                    Console.Write("Enter Schedule ID: ");
+                    var detailsScheduleId = Console.ReadLine()!;
+
+                    var schedule =
+                        scheduleService.GetScheduleById(detailsScheduleId);
+
+                    if (schedule == null)
+                    {
+                        Console.WriteLine("Schedule not found.");
+                        break;
+                    }
+
+                    Console.WriteLine("\n════════════════════════════");
+                    Console.WriteLine("      SCHEDULE DETAILS");
+                    Console.WriteLine("════════════════════════════");
+
+                    Console.WriteLine($"Schedule ID : {schedule.ScheduleId}");
+                    Console.WriteLine($"Route       : {schedule.DepartureCity} → {schedule.ArrivalCity}");
+                    Console.WriteLine($"Departure   : {schedule.DepartureDateTime}");
+                    Console.WriteLine($"Fare        : ৳{schedule.TicketPrice}");
+
+                    Console.WriteLine();
+                    Console.WriteLine("BUS INFORMATION");
+                    Console.WriteLine($"Bus ID       : {schedule.Bus.BusId}");
+                    Console.WriteLine($"Coach Number : {schedule.Bus.CoachNumber}");
+                    Console.WriteLine($"Type         : {schedule.Bus.BusType}");
+                    Console.WriteLine($"Total Seats  : {schedule.Bus.TotalSeats}");
+
+                    // Console.WriteLine();
+                    // Console.WriteLine("Seat Layout");
+                    // Console.WriteLine("[A] = Available   [X] = Booked");
+                    // Console.WriteLine();
+
+                    // for (int seat = 1; seat <= schedule.Bus.TotalSeats; seat++)
+                    // {
+                    //     var status =
+                    //         schedule.IsSeatAvailable(seat)
+                    //             ? "[A]"
+                    //             : "[X]";
+
+                    //     Console.Write($"{status}{seat,2} ");
+
+                    //     if (seat % 4 == 0)
+                    //     {
+                    //         Console.WriteLine();
+                    //     }
+                    // }
+                    Console.WriteLine();
+                    Console.WriteLine("Seat Layout");
+                    Console.WriteLine("[A] = Available   [X] = Booked");
+                    Console.WriteLine();
+
+                    for (int seat = 1; seat <= schedule.Bus.TotalSeats; seat += 4)
+                    {
+                        string s1 = schedule.IsSeatAvailable(seat)
+                            ? $"[A]{seat:D2}"
+                            : $"[X]{seat:D2}";
+
+                        string s2 = schedule.IsSeatAvailable(seat + 1)
+                            ? $"[A]{(seat + 1):D2}"
+                            : $"[X]{(seat + 1):D2}";
+
+                        string s3 = schedule.IsSeatAvailable(seat + 2)
+                            ? $"[A]{(seat + 2):D2}"
+                            : $"[X]{(seat + 2):D2}";
+
+                        string s4 = schedule.IsSeatAvailable(seat + 3)
+                            ? $"[A]{(seat + 3):D2}"
+                            : $"[X]{(seat + 3):D2}";
+
+                        Console.WriteLine($"{s1,-8}{s2,-8}    {s3,-8}{s4,-8}");
+                    }
+                    Console.WriteLine();
 
                     break;
 
