@@ -1,0 +1,15 @@
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\bin\Debug\net10.0\BusTicketSystem.exe
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\bin\Debug\net10.0\BusTicketSystem.deps.json
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\bin\Debug\net10.0\BusTicketSystem.runtimeconfig.json
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\bin\Debug\net10.0\BusTicketSystem.dll
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\bin\Debug\net10.0\BusTicketSystem.pdb
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.AssemblyInfoInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.AssemblyInfo.cs
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.sourcelink.json
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.dll
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\refint\BusTicketSystem.dll
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.pdb
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\BusTicketSystem.genruntimeconfig.cache
+C:\Users\ASUS\OneDrive\Desktop\ServerCamp\ASSIGNMENT-01\BusTicketSystem\obj\Debug\net10.0\ref\BusTicketSystem.dll
